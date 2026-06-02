@@ -1,0 +1,27 @@
+# Build output / artifacts
+build/
+out/
+dist/
+*.dll
+*.exe
+*.pex
+*.lib
+*.obj
+*.pdb
+*.exp
+*.ilk
+*.7z
+*.zip
+
+# vcpkg / CommonLibF4 are external dependencies (not vendored here)
+external/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Bundled speech model + binaries (downloaded/built, not source)
+model/
+*.bin

@@ -1,0 +1,14 @@
+[
+  {
+    "name":    "Nova",
+    "plugin":  "MyCompanionMod.esp",
+    "refID":   "0x001234",
+    "aliases": ["nova", "no va", "nove"]
+  },
+  {
+    "name":    "Ivy",
+    "plugin":  "ivy.esp",
+    "refID":   "0x0008C2",
+    "aliases": ["ivy", "ivey", "i v"]
+  }
+]
