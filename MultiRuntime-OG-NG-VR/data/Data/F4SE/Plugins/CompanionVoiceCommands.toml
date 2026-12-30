@@ -1,0 +1,41 @@
+# Companion Voice Commands — plugin config
+#
+# In a default install nothing in this file needs editing: the plugin
+# auto-discovers the bundled listener at:
+#   Data/F4SE/Plugins/CompanionVoiceCommands/voice_listener.exe
+#
+# Edit only if you want to point the plugin at a different listener (e.g. a
+# dev checkout running from source).
+
+[VoiceListener]
+
+# When true, the plugin spawns the voice listener as a child of the game
+# process at F4SE load time. The listener dies automatically when the game
+# exits (Win32 Job Object with KILL_ON_JOB_CLOSE).
+AutoStart = true
+
+# Optional. When empty (default), the plugin auto-discovers the bundled
+# listener exe next to this TOML. Provide a full command line here to
+# override — for example to run from a Python venv during development:
+#   Command = 'cmd.exe /c "C:\dev\voice_commands\run_auto.bat"'
+#
+# Microphone selection: by default the listener picks the Windows default
+# input device. The plugin appends '--prefer vr' when running under Fallout 4
+# VR, which steers the picker toward headset-mic name patterns (Oculus, Index,
+# Vive, Quest, Virtual Desktop, etc.). To force a specific mic, append:
+#   --device <int>            explicit sounddevice index (rarely portable)
+#   --device-name <substring> case-insensitive contains-match on name
+Command = ''
+
+# Optional. Working directory for the spawned process. When empty the plugin
+# derives it from Command. Leave empty to use the bundled listener defaults.
+WorkingDir = ""
+
+# Optional. Redirects listener stdout+stderr here. Useful for diagnosing
+# microphone or recognition issues. When empty the listener's output is
+# discarded (or printed in its own window if ShowWindow=true).
+LogFile = ""
+
+# false = hidden background process (recommended).
+# true  = minimized terminal window you can restore to watch live transcripts.
+ShowWindow = false

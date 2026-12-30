@@ -1,0 +1,15 @@
+{
+  "name": "my-fallout4-plugin",
+  "version": "1.0.0",
+  "description": "Fallout 4 F4SE plugin (OG/NG/VR multi-runtime)",
+  "builtin-baseline": "50c0cb48a0cf2f6fc5c7b2c0d2bafbe26d0a7ca2",
+  "dependencies": [
+    "args",
+    "fmt",
+    "rapidcsv",
+    "rsm-mmio",
+    "spdlog",
+    "tomlplusplus",
+    "xbyak"
+  ]
+}
